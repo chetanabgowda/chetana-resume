@@ -3,74 +3,231 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chetana | Resume</title>
+<title>Chetana Dyamanagoudra | Resume</title>
+
 <style>
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
-  padding: 35px 8%;
-  background: #171914;
-  color: #f4f4e9;
+  padding: 30px 12px;
+  background: #e9edf3;
+  color: #263448;
   font-family: Arial, sans-serif;
-  line-height: 1.7;
 }
-h1 { color: #c5f36b; font-size: 42px; }
-h2 { color: #c5f36b; border-bottom: 1px solid #555; padding-bottom: 8px; }
-p, li { color: #d5d5cb; }
-a { color: #c4a5ff; }
-section { margin-top: 28px; }
+
+.toolbar {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+button {
+  background: #183b63;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background: #285783;
+}
+
+.resume {
+  width: 210mm;
+  min-height: 297mm;
+  max-width: 100%;
+  margin: auto;
+  padding: 22mm 20mm;
+  background: white;
+  box-shadow: 0 4px 20px #0002;
+}
+
+header {
+  border-bottom: 3px solid #244e78;
+  padding-bottom: 18px;
+}
+
+h1 {
+  margin: 0;
+  color: #183b63;
+  font-size: 30px;
+  letter-spacing: 1px;
+}
+
+.role {
+  color: #66819d;
+  margin-top: 8px;
+  font-size: 15px;
+}
+
+.contact {
+  color: #566579;
+  font-size: 12px;
+  margin-top: 12px;
+  line-height: 1.8;
+}
+
+h2 {
+  color: #244e78;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 1px solid #cbd6e1;
+  padding-bottom: 7px;
+  margin-top: 25px;
+}
+
+p, li {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #465365;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+strong {
+  color: #263d58;
+}
+
+a {
+  color: #244e78;
+  text-decoration: none;
+}
+
+footer {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 11px;
+  color: #8290a0;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+
+  body {
+    padding: 0;
+    background: white;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .toolbar {
+    display: none;
+  }
+
+  .resume {
+    width: 210mm;
+    min-height: 297mm;
+    box-shadow: none;
+    margin: 0;
+  }
+}
 </style>
 </head>
+
 <body>
 
-<h1>CHETANA DYAMANAGOUDRA</h1>
-<p>Computer Science and Engineering Student | 5th Semester</p>
+<div class="toolbar">
+  <button onclick="window.print()">Print / Save as PDF</button>
+</div>
+
+<main class="resume">
+
+<header>
+  <h1>CHETANA DYAMANAGOUDRA</h1>
+  <div class="role">
+    Computer Science and Engineering Student
+  </div>
+
+  <div class="contact">
+    Email: Add your email address<br>
+    Phone: Add your contact number<br>
+    GitHub:
+    <a href="https://github.com/chetanabgowda">
+      github.com/chetanabgowda
+    </a>
+  </div>
+</header>
 
 <section>
-<h2>Career Objective</h2>
-<p>Motivated Computer Science student interested in learning
-new technologies and developing practical skills in software
-and web development.</p>
+  <h2>Career Objective</h2>
+  <p>
+    Motivated Computer Science and Engineering student
+    interested in technology, Python, Artificial Intelligence
+    and Web Development. Eager to learn new technologies
+    and apply technical knowledge through practical projects.
+  </p>
 </section>
 
 <section>
-<h2>Education</h2>
-<p><b>BE – Computer Science and Engineering</b></p>
-<p>Smt. Kamala and Sri Venkappa M. Agadi College of
-Engineering and Technology, Laxmeshwar</p>
-<p>Currently studying in 5th Semester</p>
+  <h2>Education</h2>
+  <p>
+    <strong>Bachelor of Engineering – Computer Science
+    and Engineering</strong><br>
+    Smt. Kamala and Sri Venkappa M. Agadi College of
+    Engineering and Technology, Laxmeshwar<br>
+    Currently studying – 5th Semester
+  </p>
 </section>
 
 <section>
-<h2>Technical Skills</h2>
-<ul>
-<li>Python</li>
-<li>Web Development</li>
-<li>AI Tools</li>
-<li>Git and GitHub</li>
-</ul>
+  <h2>Technical Skills</h2>
+  <ul>
+    <li>Python</li>
+    <li>Web Development (HTML and CSS)</li>
+    <li>Artificial Intelligence Tools</li>
+    <li>Git and GitHub</li>
+  </ul>
 </section>
 
 <section>
-<h2>Projects</h2>
-<p><b>College Event Website</b></p>
-<p>Frontend : HTML,CSS.JavaScript
-
-  
-   Backend  : node.js
-
-  
-   Database : Firebase.</p>
+  <h2>Projects</h2>
+  <p>
+    <strong>Personal Portfolio Website</strong><br>
+    Created and hosted a personal portfolio using HTML,
+    CSS and GitHub Pages.
+  </p>
+  <p>
+    <strong>Resume and Biodata Websites</strong><br>
+    Developed separate web pages to present professional
+    and personal information using HTML and CSS.
+  </p>
+  <p>
+    <strong>College Event Website</strong><br>
+    Add your actual project description and technologies here.
+  </p>
 </section>
 
 <section>
-<h2>Interests</h2>
-<p>Technology : Artificial Intelligence and Web Development</p>
+  <h2>Areas of Interest</h2>
+  <p>
+    Web Development · Artificial Intelligence ·
+    Programming · Emerging Technologies
+  </p>
 </section>
 
 <section>
-<h2>GitHub</h2>
-<a href="https://github.com/chetanabgowda">View My GitHub Profile</a>
+  <h2>Declaration</h2>
+  <p>
+    I hereby declare that the information provided above
+    is true and correct to the best of my knowledge.
+  </p>
 </section>
 
+<footer>
+  Chetana Dyamanagoudra | Resume
+</footer>
+
+</main>
 </body>
 </html>
